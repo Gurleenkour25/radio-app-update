@@ -1,0 +1,38 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  text-align: center;
+}
+
+.btn {
+  margin: 10px 10px;
+  background-color: #21295c;
+  color: #fff;
+}
+
+.card {
+  margin: 10px 20px;
+  height: 150px;
+  width: 300px;
+  position: relative;
+  background-color: #21295c;
+}
+
+.card-header {
+  position: absolute;
+  left: 150px;
+  margin: 10px;
+}
+
+.card-header h6{
+  font-size: 12px;
+  color: white;
+}
+
+.card-body {
+  height: 150px;
+}
